@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.tmp
+workbuddy-output/
+__pycache__/
+*.pyc
